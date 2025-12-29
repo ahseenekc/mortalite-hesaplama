@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VS Code ayarları
+.vscode/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Paketleme artıkları
+build/
+dist/
+*.egg-info/
+
+# Ortam değişkenleri
+.env
